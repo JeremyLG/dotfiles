@@ -13,7 +13,9 @@ sudo pacman -Syu \
   direnv talosctl kubectl \
   codium ghostty neovim docker docker-compose docker-buildx zip just kubeconform postgresql-libs \
   dolphin fzf eza bat go \
-  nmap moonlight-qt wireguard-tools wakeonlan
+  nmap moonlight-qt wireguard-tools wakeonlan cups
+
+sudo systemctl enable --now cups.service
 
 yay -S ib-tws
 # if issues

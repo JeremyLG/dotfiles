@@ -65,7 +65,8 @@ autostart = ["noctalia", "ghostty -e bash -ic 'codelor; exec bash'"]  # "noctali
 # https://docs.noctalia.dev/umbriel/outputs/
 #
 [output.DP-1]
-mode = "1920x1080@144"
+# mode = "1920x1080@144"
+mode = "2560x1440@165"
 position = [0, 0]
 scale = 1
 vrr = "fullscreen"
@@ -74,7 +75,8 @@ sdr_transfer = "gamma22" # Or "srgb" for piecewise SDR decoding in HDR.
 workspaces = ["", "", "", "", ""]
 
 [output.eDP-1]
-position = [1920, 0]
+# position = [1920, 0]
+position = [2560, 0]
 mode = "1920x1080@60"
 scale = 1.5
 vrr = "fullscreen"
